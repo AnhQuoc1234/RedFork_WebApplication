@@ -1,0 +1,34 @@
+<nav class="flex justify-between items-center px-8 py-4 bg-white shadow-sm sticky top-0 z-50">
+  <a href="/" class="text-[#DA251D] text-3xl font-bold logo-font tracking-wide drop-shadow-md hover:opacity-90 transition">RedFork</a>
+
+  <!-- links -->
+  <ul class="flex space-x-6 text-gray-800 font-medium">
+    <li><a href="/" class="hover:text-red-600">Home</a></li>
+    <li><a href="/about" class="hover:text-red-600">About</a></li>
+    <li><a href="/menu" class="hover:text-red-600">Menu</a></li>
+    <li><a href="/news" class="hover:text-red-600">News</a></li>
+    <li><a href="/contactus" class="hover:text-red-600">Contact</a></li>
+    <li id="adminBookingBtn" class="hidden"><a href="/admin_booking" class="hover:text-red-600">Admin_Booking</a></li>
+    <li id="adminContactBtn" class="hidden"><a href="/admin_contact" class="hover:text-red-600">Admin_Contact</a></li>
+  </ul>
+
+  <!-- Right buttons -->
+  <div class="flex items-center space-x-2">
+    <!-- Sign in / Signup -->
+    <div id="authButtons" class="flex space-x-2">
+      <a href="/login"><button class="bg-red-600 text-white px-4 py-2 rounded hover:bg-red-700">Sign In</button></a>
+      <a href="/signup"><button class="bg-white text-red-600 px-4 py-2 rounded border border-red-600 hover:bg-red-100">Get Started</button></a>
+    </div>
+
+    <!--  Dropdown -->
+    <div id="userDropdownContainer" class="relative hidden">
+      <button id="userMenuBtn" class="p-2 rounded-full hover:bg-gray-100 focus:outline-none">
+        <img id="navAvatar" src = "https://cdn-icons-png.flaticon.com/512/1077/1077114.png"class = "w-8 h-8 rounded-full object-cover" alt ="User"/> 
+      </button>
+      <div id="userDropdown" class="absolute right-0 mt-2 w-48 bg-[#1C2A4D] rounded-md shadow-lg text-white z-50 hidden">
+        <a href="/profile" class="block px-4 py-2 hover:bg-[#2e3b5e]">My Account</a>
+        <button id="logoutBtn" class="w-full text-left px-4 py-2 hover:bg-[#2e3b5e]">Logout</button>
+      </div>
+    </div>
+  </div>
+</nav>

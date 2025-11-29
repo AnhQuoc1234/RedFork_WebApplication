@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin QR Check-in</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        // Initialize Firebase
+        const firebaseConfig = {
+            apiKey: "AIzaSyBOZJwS6_HaHpH75Zh4hFjOUnzFhHeHDk4",
+            authDomain: "redfork-5f97e.firebaseapp.com",
+            projectId: "redfork-5f97e",
+            storageBucket: "redfork-5f97e.firebasestorage.app",
+            messagingSenderId: "728620954687",
+            appId: "1:728620954687:web:1b7c41cb76c34d2053b48a",
+            measurementId: "G-5DK7N5WLPT"
+        };
+        firebase.initializeApp(firebaseConfig);
+    </script>
+
+    <!--HTML5 QR Library -->
+    <script src="https://unpkg.com/html5-qrcode"></script>
+
+</head>
+
+<body class="min-h-screen bg-gray-100 flex flex-col items-center justify-center px-4">
+    <h1 class="text-2xl font-semibold text-gray-800 mb-6">QR Check-In Scanner</h1>
+
+    <div id="qr-reader" class="w-[300px] max-w-full bg-white rounded-xl shadow-md p-4 border border-gray-200"></div>
+
+    <p id="scanResult" class="mt-4 text-center font-semibold text-green-600"></p>
+
+    <!-- Script-->
+<script type="module" src="/static/js/controllers/admin_qrscan.js"></script>
+
+
+</body>
+
+</html>

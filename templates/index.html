@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>RedFork</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <style>
+    .logo-font {
+      font-family: 'Dancing Script', cursive;
+    }
+  </style>
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+</head>
+
+<body class="bg-gray-50">
+
+  {% include 'partials/navbar.html' %}
+  <section class="w-full">
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <img src="https://images.pexels.com/photos/6824661/pexels-photo-6824661.jpeg"
+            class="w-full h-[400px] object-cover object-center rounded-xl shadow-md" />
+        </div>
+        <div class="swiper-slide">
+          <img src="https://images.pexels.com/photos/3298181/pexels-photo-3298181.jpeg"
+            class="w-full h-[400px] object-cover object-center rounded-xl shadow-md" />
+        </div>
+        <div class="swiper-slide">
+          <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg"
+            class="w-full h-[400px] object-cover object-center rounded-xl shadow-md" />
+        </div>
+        <div class="swiper-slide">
+          <img src="https://images.pexels.com/photos/1565982/pexels-photo-1565982.jpeg"
+            class="w-full h-[400px] object-cover object-center rounded-xl shadow-md" />
+        </div>
+        <div class="swiper-slide">
+          <img src="https://images.pexels.com/photos/376464/pexels-photo-376464.jpeg"
+            class="w-full h-[400px] object-cover object-center rounded-xl shadow-md" />
+        </div>
+      </div>
+
+      <!-- Controls -->
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-pagination"></div>
+    </div>
+  </section>
+
+  <!-- Menu Preview -->
+  <section class="py-16 bg-white">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl font-bold text-gray-800">Our Signature Menu</h2>
+      <p class="text-gray-500 max-w-xl mx-auto">Discover our chef's carefully crafted dishes, featuring fresh seasonal
+        ingredients and innovative culinary techniques.</p>
+    </div>
+    <div class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 px-4">
+      <!--  menu items -->
+      <div class="bg-white border rounded-xl p-6 text-center shadow">
+        <img src="https://images.pexels.com/photos/675951/pexels-photo-675951.jpeg"
+          class="w-full h-44 object-cover rounded mb-4" />
+        <h3 class="font-bold text-xl text-gray-900">Signature Steaks</h3>
+        <p class="text-gray-600 mt-2">Premium cuts of beef, expertly grilled to perfection and served with seasonal
+          accompaniments.</p>
+        <p class="text-blue-700 font-semibold mt-3">Starting from $10</p>
+      </div>
+      <div class="bg-white border rounded-xl p-6 text-center shadow">
+        <img src="https://images.pexels.com/photos/46239/salmon-dish-food-meal-46239.jpeg"
+          class="w-full h-44 object-cover rounded mb-4" />
+        <h3 class="font-bold text-xl text-gray-900">Fresh Seafood</h3>
+        <p class="text-gray-600 mt-2">Daily fresh catches prepared with Mediterranean influences and house-made pasta.
+        </p>
+        <p class="text-blue-700 font-semibold mt-3">Starting from $15</p>
+      </div>
+      <div class="bg-white border rounded-xl p-6 text-center shadow">
+        <img src="https://images.pexels.com/photos/3026801/pexels-photo-3026801.jpeg"
+          class="w-full h-44 object-cover rounded mb-4" />
+        <h3 class="font-bold text-xl text-gray-900">Artisanal Desserts</h3>
+        <p class="text-gray-600 mt-2">House-made desserts crafted by our pastry chef using high quality ingredients with
+          flavorful taste.</p>
+        <p class="text-blue-700 font-semibold mt-3">Starting from $8</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- How RedFork Works -->
+  <section class="py-20 bg-white relative">
+    <div class="max-w-5xl mx-auto px-4 text-center">
+      <h2 class="text-3xl font-bold text-gray-800 mb-4">How RedFork Works</h2>
+      <p class="text-gray-500 mb-12">Find out our best deal ever.</p>
+      <div class="flex flex-col md:flex-row items-center justify-between gap-8 relative">
+        <div class="flex-1 text-center bg-white shadow-lg rounded-xl p-6 z-10">
+          <div
+            class="text-white bg-red-900 w-10 h-10 mx-auto rounded-full flex items-center justify-center font-bold mb-4">
+            1</div>
+          <h3 class="text-xl font-semibold text-gray-800 mb-2">Book</h3>
+          <p class="text-gray-600 text-sm">Reserve your table online.</p>
+        </div>
+        <div class="flex-1 text-center bg-white shadow-lg rounded-xl p-6 z-10">
+          <div
+            class="text-white bg-red-900 w-10 h-10 mx-auto rounded-full flex items-center justify-center font-bold mb-4">
+            2</div>
+          <h3 class="text-xl font-semibold text-gray-800 mb-2">Arrive</h3>
+          <p class="text-gray-600 text-sm">Be greeted and enjoy our curated ambiance.</p>
+        </div>
+        <div class="flex-1 text-center bg-white shadow-lg rounded-xl p-6 z-10">
+          <div
+            class="text-white bg-red-900 w-10 h-10 mx-auto rounded-full flex items-center justify-center font-bold mb-4">
+            3</div>
+          <h3 class="text-xl font-semibold text-gray-800 mb-2">Dine</h3>
+          <p class="text-gray-600 text-sm">Savor our chef's culinary creations in an elegant setting.</p>
+        </div>
+        <div class="absolute top-1/2 left-0 right-0 border-t-2 border-blue-900 z-0"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking -->
+  <section class="bg-white py-20 px-4">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16 items-start">
+      <div>
+        <p class="text-blue-700 font-medium mb-2">[ Make a Reservation ]</p>
+        <h2 class="text-3xl font-bold text-gray-800 mb-4">Book Your Table at RedFork</h2>
+        <p class="text-gray-600 mb-6">Experience exceptional dining at RedFork. Reserve your table now and let us create
+          an unforgettable culinary journey for you.</p>
+        <ul class="space-y-4 text-gray-700">
+          <li class="flex items-start gap-3"><span class="text-blue-800 text-xl">🍽️</span>
+            <div><strong>Fine Dining Experience</strong><br />Elegant atmosphere and exquisite cuisine</div>
+          </li>
+          <li class="flex items-start gap-3"><span class="text-blue-800 text-xl">⏱️</span>
+            <div><strong>Instant Confirmation</strong><br />Secure your preferred dining time</div>
+          </li>
+          <li class="flex items-start gap-3"><span class="text-blue-800 text-xl">💙</span>
+            <div><strong>Personalized Service</strong><br />Attentive staff at your service</div>
+          </li>
+        </ul>
+      </div>
+
+      <form id="bookingForm" class="bg-gray-50 p-8 rounded-xl shadow-lg space-y-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <input id="fullName" type="text" placeholder="Full Name" class="border p-3 rounded w-full" required>
+          <input id="phone" type="tel" placeholder="Phone Number" class="border p-3 rounded w-full" required>
+        </div>
+        <input id="email" type="email" placeholder="Email Address" class="border p-3 rounded w-full" required>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <input id="date" type="date" class="border p-3 rounded w-full" required>
+          <select id="time" class="border p-3 rounded w-full" required>
+            <option value="">Select Time</option>
+            <option>10:00</option>
+            <option>11:00</option>
+            <option>12:00</option>
+            <option>13:00</option>
+            <option>14:00</option>
+            <option>15:00</option>
+            <option>16:00</option>
+            <option>17:00</option>
+            <option>18:00</option>
+            <option>19:00</option>
+          </select>
+        </div>
+        <select id="guests" class="border p-3 rounded w-full" required>
+          <option value="">Select Guests</option>
+          <option>1</option>
+          <option>2</option>
+          <option>3</option>
+          <option>4</option>
+          <option>5+</option>
+        </select>
+        <textarea id="notes" class="border p-3 rounded w-full"
+          placeholder="Any dietary requirements or special occasions?"></textarea>
+        <button type="submit" class="bg-red-900 hover:bg-red-800 text-white font-bold py-2 px-6 rounded w-full">Book
+          Table</button>
+        <p class="text-xs text-center text-gray-500">By booking, you agree to our <a href="/reservation"
+            class="underline">Reservation Policy</a>.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="bg-lime-900 text-white py-10 text-center px-4">
+    <h2 class="text-2xl font-bold mb-2">Stay Updated with RedFork</h2>
+    <p class="mb-4 text-sm text-gray-200">Subscribe to our newsletter for dining offers & inspiration</p>
+
+    <form id="newsletterForm" class="flex justify-center max-w-md mx-auto">
+      <input id="newsletterEmail" type="email" placeholder="Your email address" class="p-2 rounded-l w-full text-black"
+        required>
+      <button type="submit" class="bg-[#DA251D] hover:bg-red-700 px-4 rounded-r text-white font-semibold">
+        Subscribe
+      </button>
+    </form>
+  </section>
+
+  {% include 'partials/footer.html' %}
+
+  <script>
+    const swiper = new Swiper(".mySwiper", {
+      loop: true, // set loop
+      autoplay: {
+        delay: 3500, // 3,5 second
+        disableOnInteraction: false,
+      },
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+      },
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+    });
+  </script>
+
+  <!-- Scripts -->
+  <script type="module" src="/static/js/controllers/booking.js"></script>
+
+  <script type="module" src="/static/js/controllers/newsletter.js"></script>
+
+  <script type="module" src="/static/js/controllers/navbar.js"></script>
+
+</body>
+
+</html>

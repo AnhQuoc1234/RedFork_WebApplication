@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Booking Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <style>
+        .logo-font {
+            font-family: 'Dancing Script', cursive;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50">
+    {% include 'partials/navbar.html' %}
+
+    <!-- Booking Table Section -->
+    <section id="bookingTableWrapper" class="hidden">
+        <h2 class="text-2xl font-bold mb-4 text-center text-primary">Booking Table Dashboard</h2>
+
+        <div class="overflow-x-auto">
+            <table class="w-full table-auto border border-gray-300 bg-white rounded">
+                <thead class="bg-gray-100">
+                    <tr>
+                        <th class="p-2">Name</th>
+                        <th class="p-2">Email</th>
+                        <th class="p-2">Phone</th>
+                        <th class="p-2">Guests</th>
+                        <th class="p-2">Date</th>
+                        <th class="p-2">Time</th>
+                        <th class="p-2">Note</th>
+                        <th class="p-2">QRCode</th>
+                        <th class="p-2">Action</th>
+                    </tr>
+                </thead>
+                <tbody id="bookingTable"></tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Edit Modal-->
+    <div id="editBookingModal"
+        class="hidden fixed inset-0 flex items-center justify-center bg-black bg-opacity-50 z-50">
+        <form id="editBookingForm" class="bg-white p-6 rounded shadow-md space-y-4">
+            <input type="hidden" id="editBookingId" />
+
+            <input type="text" id="editName" placeholder="Full Name" class="w-full border p-2 rounded" required />
+            <input type="email" id="editEmail" placeholder="Email" class="w-full border p-2 rounded" required />
+            <input type="text" id="editPhone" placeholder="Phone" class="w-full border p-2 rounded" />
+            <input type="number" id="editGuests" placeholder="Guests" class="w-full border p-2 rounded" />
+            <input type="date" id="editDate" class="w-full border p-2 rounded" required />
+            <input type="time" id="editTime" class="w-full border p-2 rounded" required />
+            <textarea id="editNote" placeholder="Note" class="w-full border p-2 rounded"></textarea>
+
+            <div class="flex justify-end space-x-2">
+                <button type="submit" class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">Save</button>
+                <button type="button" onclick="closeEditModal()"
+                    class="bg-gray-400 text-white px-4 py-2 rounded hover:bg-gray-500">Cancel</button>
+            </div>
+        </form>
+    </div>
+
+    <!-- Modal QR for admin -->
+    <div id="qrModal" class="hidden fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50">
+        <div class="bg-white p-6 rounded-xl shadow-lg text-center">
+            <p class="mb-4 font-bold text-lg">Customer QR Code</p>
+            <canvas id="qrCanvas"></canvas>
+            <button id="downloadQR"
+                class="mt-3 px-4 py-2 bg-green-500 text-white rounded hover:bg-green-600">Download</button>
+            <button id="closeQr" class="mt-2 px-4 py-2 bg-red-500 text-white rounded hover:bg-red-600">Close</button>
+        </div>
+    </div>
+
+
+
+    <!--Scripts-->
+    <script type="module" src="/static/js/controllers/admin_booking.js"></script>
+
+    <script type="module" src="/static/js/controllers/navbar.js"></script>
+
+</body>
+
+</html>

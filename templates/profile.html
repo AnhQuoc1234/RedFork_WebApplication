@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile | RedFork</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <style>
+        .logo-font {
+            font-family: 'Dancing Script', cursive;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+    {% include 'partials/navbar.html' %}
+
+    <!-- Profile Wrapper -->
+    <section id="profileWrapper" class="max-w-5xl mx-auto p-6">
+        <h2 class="text-3xl font-semibold mb-6">Your Profile</h2>
+
+        <!--Profile Modal-->
+        <form id="editProfileForm" class="hidden mt-4 p-4 border rounded bg-white shadow w-full max-w-md mx-auto">
+            <h2 class="text-xl font-bold mb-4">Edit Profile</h2>
+
+            <label class="block mb-2">Name</label>
+            <input type="text" id="editName" class="w-full p-2 border rounded mb-4">
+
+            <label class="block mb-2">Current Password</label>
+            <input type="password" id="currentPassword" class="w-full p-2 border rounded mb-4">
+
+            <label class="block mb-2">New Password</label>
+            <input type="password" id="editPassword" class="w-full p-2 border rounded mb-4">
+
+            <label class="block mb-2">Upload Avatar</label>
+            <input type="file" id="editAvatar" class="w-full p-2 border rounded mb-4">
+
+            <button id="cancelBtn" type="button"
+                class="bg-white text-gray-700 border border-gray-300 px-5 py-2 rounded hover:bg-gray-100">Cancel</button>
+            <button type="submit" class="bg-red-600 text-white px-4 py-2 rounded hover:bg-red-700">Save Changes</button>
+
+
+        </form>
+
+        <!-- User Info -->
+        <div id="userInfo" class="bg-white shadow rounded-lg p-5 mb-6">
+            <div class="flex items-center space-x-4">
+                <img id="userAvatar" src="https://images.pexels.com/photos/3135235/pexels-photo-3135235.jpeg"
+                    class="w-16 h-16 rounded-full" alt="Avatar">
+                <div>
+                    <h3 id="userName" class="text-xl font-bold">User Name</h3>
+                    <p id="userEmail" class="text-gray-600">user@example.com</p>
+                    <p id="userRole" class="text-sm text-green-600 mt-1">Role:</p>
+                </div>
+            </div>
+        </div>
+
+        <button id="toggleEditForm" class="mt-2 text-blue-600 hover:undrline">Edit Profile</button>
+
+        <!-- Booking History -->
+        <div id="bookingHistory" class="bg-white shadow rounded-lg p-5 mb-6">
+            <h3 class="text-xl font-semibold mb-3">Your Bookings</h3>
+            <table class="w-full border rounded text-sm">
+                <thead class="bg-gray-100">
+                    <tr>
+                        <th class="p-2 text-left">Date</th>
+                        <th class="p-2 text-left">Time</th>
+                        <th class="p-2 text-left">Guests</th>
+                        <th class="p-2 text-left">Note</th>
+                        <th class="p-2 text-left">Check In</th>
+                        <th class="p-2 text-left">Status</th>
+
+                    </tr>
+                </thead>
+                <tbody id="bookingTable" class="divide-y"></tbody>
+            </table>
+        </div>
+
+        <!-- Contact Messages -->
+        <div id="contactMessages" class="bg-white shadow rounded-lg p-5 mb-6">
+            <h3 class="text-xl font-semibold mb-3">Your Contact Messages</h3>
+            <table class="w-full border rounded text-sm">
+                <thead class="bg-gray-100">
+                    <tr>
+                        <th class="p-2 text-left">Message</th>
+                        <th class="p-2 text-left">Reply</th>
+                    </tr>
+                </thead>
+                <tbody id="contactTable" class="divide-y"></tbody>
+            </table>
+        </div>
+
+        <!-- Modal show QR -->
+        <div id="qrModal" class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 hidden">
+            <div id="qrModalBody" class="bg-white p-6 rounded shadow text-center">
+                <h2 class="text-xl font-semibold mb-4">Check-in QR Code</h2>
+                <canvas id="qrCanvas" class="mx-auto"></canvas>
+                <div class="flex justify-center gap-4 mt-6">
+                    <button id="closeQr"
+                        class="mt-4 px-4 py-2 bg-red-500 text-white rounded-lg hover:bg-red-500">Close</button>
+                    <a id="downloadQrBtn" class="bg-green-500 text-white px-4 py-2 rounded hover:bg-green-600">Download QR Code</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Admin Panel -->
+        <div id="adminPanel" class="hidden bg-white shadow rounded-lg p-5">
+            <h3 class="text-xl font-semibold mb-3 text-red-600">Admin Dashboard</h3>
+            <p class="text-gray-700 mb-4">Quick access to admin functions:</p>
+            <div class="flex space-x-3">
+                <a href="/admin_booking" class="px-4 py-2 bg-blue-600 text-white rounded hover:bg-blue-700">Booking
+                    Dashboard</a>
+                <a href="/admin_contact" class="px-4 py-2 bg-green-600 text-white rounded hover:bg-green-700">Contact
+                    Dashboard</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scripts -->
+    <script type="module" src="/static/js/controllers/profile.js"></script>
+
+    <script type="module" src="/static/js/controllers/navbar.js"></script>
+
+    <script type="module" src="/static/js/controllers/firebase.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/qrcode@1.5.1/build/qrcode.min.js"></script>
+</body>
+
+</html>

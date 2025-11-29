@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login | RedFork</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .logo-font {
+      font-family: 'Dancing Script', cursive;
+    }
+  </style>
+
+  <!-- Firebase CDN -->
+  <script src="https://www.gstatic.com/firebasejs/12.1.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/12.1.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/12.1.0/firebase-firestore-compat.js"></script>
+
+</head>
+
+<body class="bg-gray-50">
+
+  <!-- Navbar -->
+  <nav class="flex justify-between items-center px-8 py-4 bg-white shadow-sm sticky top-0 z-50">
+    <a href="/" class="text-[#DA251D] text-2xl font-bold logo-font">RedFork</a>
+
+    <a href="/" class="hover:text-primary">Back to Home</a>
+  </nav>
+
+  <!-- Login Form -->
+  <div class="flex justify-center items-center min-h-screen pt-8 pb-16">
+    <div class="bg-white p-8 rounded-lg shadow-md w-full max-w-md">
+      <h2 class="text-2xl font-bold text-center mb-2">Welcome</h2>
+      <p class="text-center text-sm text-gray-500 mb-6">Log in to your RedFork account</p>
+
+      <form id="loginForm" class="space-y-4">
+        <div>
+          <label for="email" class="block mb-1 text-sm font-medium">Email Address *</label>
+          <input type="email" id="email"
+            class="w-full border border-gray-300 px-3 py-2 rounded focus:outline-none focus:ring-2 focus:ring-red-400"
+            required>
+        </div>
+
+        <div>
+          <label for="password" class="block mb-1 text-sm font-medium">Password *</label>
+          <input type="password" id="password"
+            class="w-full border border-gray-300 px-3 py-2 rounded focus:outline-none focus:ring-2 focus:ring-red-400"
+            required>
+        </div>
+
+        <!--Google Button-->
+        <button id="googleLoginBtn"
+          class="bg-white border border-gray-300 text-gray-700 w-full py-2 rounded hover:bg-gray-100 flex items-center justify-center gap-2">
+          <img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg" class="w-5 h-5">
+          <span>Continue with Google</span>
+        </button>
+
+        <!--Check Box and Forgot Password-->
+        <div class="flex items-center justify-between text-sm">
+          <label class="flex items-center">
+            <input type="checkbox" class="mr-2">
+            Remember me
+          </label>
+          <a href="/forgot" class="text-red-500 hover:underline">Forgot Password?</a>
+        </div>
+
+        <button type="submit" class="w-full bg-red-600 text-white py-2 rounded hover:bg-red-700">Log In</button>
+      </form>
+
+      <p class="text-sm text-center mt-6">
+        Don't have an account?
+        <a href="/signup" class="text-red-500 hover:underline">Create one</a>
+      </p>
+    </div>
+  </div>
+
+  {% include 'partials/footer.html' %}
+
+  <!-- Scripts -->
+  <script type="module" src="/static/js/controllers/login.js"></script>
+
+  <script type="module" src="/static/js/firebase/firebase.js"></script>
+
+
+</body>
+
+</html>

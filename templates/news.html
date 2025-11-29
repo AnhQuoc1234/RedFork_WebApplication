@@ -1,0 +1,128 @@
+<!-- news.html (Full Version) -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RedFork News</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+  <style>
+    .logo-font {
+      font-family: 'Dancing Script', cursive;
+    }
+  </style>
+</head>
+
+<body class="bg-gray-50">
+  {% include 'partials/navbar.html' %}
+
+  <!-- Hero Title -->
+  <section class="text-center py-10 px-4">
+    <h2 class="text-3xl font-bold">News</h2>
+    <!-- <button data-category="0" class="bg-[#DA251D] text-white px-4 py-2 rounded-full text-sm font-medium">All</button> -->
+  </section>
+
+  <!-- Newsletter Section -->
+  <section class="max-w-6xl mx-auto px-4 mb-12">
+
+    <!-- Admin Add News Button -->
+    <div id="add_news_wrapper" class="hidden flex justify-center">
+      <button id="add_news" class="bg-[#DA251D] text-white px-4 py-2 rounded shadow-md hover:bg-red-600">+ Add
+        News</button>
+    </div>
+
+    <!-- Add News Form -->
+    <div id="addNewsletterForm" class="hidden max-w-xl mx-auto mb-6 bg-white p-6 rounded shadow">
+      <form id="addNewsForm">
+        <h3 class="text-xl font-bold mb-4">Add News</h3>
+        <input id="newsTitle" type="text" placeholder="Title" class="w-full border p-2 mb-2 rounded" required />
+        <textarea id="newsContent" placeholder="Content" class="w-full border p-2 mb-2 rounded" required></textarea>
+        <input id="newsDate" type="date" class="w-full border p-2 mb-2 rounded" required />
+        <input id="newsImage" type="text" placeholder="Image URL" class="w-full border p-2 mb-2 rounded" required />
+        <div class="flex justify-end gap-3">
+          <button type="button" id="cancelNewsBtn"
+            class="text-gray-500 border px-4 py-2 rounded hover:bg-gray-100">Cancel</button>
+          <button type="submit" class="bg-[#DA251D] text-white px-4 py-2 rounded hover:bg-red-700">Add</button>
+        </div>
+      </form>
+    </div>
+
+    <!-- Edit News Form -->
+    <div id="editNewsletter" class="hidden max-w-xl mx-auto mb-6 bg-white p-6 rounded shadow">
+      <form id="editNewsletterForm">
+        <h3 class="text-xl font-bold mb-4">Edit News</h3>
+        <input id="editNewsTitle" type="text" class="w-full border p-2 mb-2 rounded" required />
+        <textarea id="editNewsContent" class="w-full border p-2 mb-2 rounded" required></textarea>
+        <input id="editNewsDate" type="date" class="w-full border p-2 mb-2 rounded" required />
+        <input id="editNewsImage" type="text" placeholder="Image URL" class="w-full border p-2 mb-2 rounded" />
+        <div class="flex justify-end gap-3">
+          <button type="submit" class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">Update</button>
+          <button type="button" id="cancelEditNewsBtn"
+            class="text-gray-500 border px-4 py-2 rounded hover:bg-gray-100">Cancel</button>
+        </div>
+      </form>
+    </div>
+
+    <!-- Newsletter Container -->
+    <div id="newsContainer" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+  </section>
+
+  <!-- Deals Section -->
+  <section class="bg-gray-100 py-10 px-4">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-2xl font-bold text-center mb-6">Deals</h2>
+
+      <!-- Admin Add Deals Button -->
+      <div id="add_deals_wrapper" class="hidden mt-4 flex justify-center">
+        <button id="add_deals" class="bg-[#DA251D] text-white px-4 py-2 rounded shadow-md hover:bg-red-600">+ Add
+          Deals</button>
+      </div>
+
+      <!-- Add Deals Form -->
+      <div id="addDealForm" class="hidden max-w-xl mx-auto mb-6 bg-white p-6 rounded shadow">
+        <form id="addDealFormForm">
+          <h3 class="text-xl font-bold mb-4">Add Deal</h3>
+          <input id="dealTitle" type="text" placeholder="Title" class="w-full border p-2 mb-2 rounded" required />
+          <input id="dealDesc" type="text" placeholder="Description" class="w-full border p-2 mb-2 rounded" required />
+          <input id="dealExpiry" type="date" class="w-full border p-2 mb-2 rounded" required />
+          <input id="dealImage" type="text" placeholder="Image URL" class="w-full border p-2 mb-2 rounded" required />
+          <div class="flex justify-end gap-3">
+            <button type="button" id="cancelDealBtn"
+              class="text-gray-500 border px-4 py-2 rounded hover:bg-gray-100">Cancel</button>
+            <button type="submit" class="bg-[#DA251D] text-white px-4 py-2 rounded hover:bg-red-700">Save</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Edit Deal Form -->
+      <div id="editDealForm" class="hidden max-w-xl mx-auto mb-6 bg-white p-6 rounded shadow">
+        <form id="editDealFormForm">
+          <h3 class="text-xl font-bold mb-4">Edit Deal</h3>
+          <input id="editDealTitle" type="text" class="w-full border p-2 mb-2 rounded" required />
+          <input id="editDealDesc" type="text" class="w-full border p-2 mb-2 rounded" required />
+          <input id="editDealExpiry" type="date" class="w-full border p-2 mb-2 rounded" required />
+          <input id="editDealImage" type="text" class="w-full border p-2 mb-2 rounded" />
+          <div class="flex justify-end gap-3">
+            <button type="submit" class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">Update</button>
+            <button type="button" id="cancelEditDealBtn"
+              class="text-gray-500 border px-4 py-2 rounded hover:bg-gray-100">Cancel</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Deals Container -->
+      <div id="dealsContainer" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </div>
+  </section>
+
+  {% include 'partials/footer.html' %}
+
+  <!-- Scripts -->
+  <script type="module" src="/static/js/controllers/news.js"></script>
+
+  <script type="module" src="/static/js/controllers/navbar.js"></script>
+</body>
+
+</html>

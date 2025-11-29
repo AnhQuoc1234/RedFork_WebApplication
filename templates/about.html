@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us | RedFork</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .logo-font {
+      font-family: 'Dancing Script', cursive;
+    }
+  </style>
+</head>
+
+<body class="bg-gray-50">
+
+  {% include 'partials/navbar.html' %}
+
+  <!-- Hero -->
+  <section class="h-[400px] bg-cover bg-center relative"
+    style="background-image: url('https://images.pexels.com/photos/784633/pexels-photo-784633.jpeg');">
+    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center">
+      <div class="text-white text-center px-6">
+        <h1 class="text-4xl font-bold mb-2">About RedFork</h1>
+        <p class="text-sm">Where food meets innovation and hospitality</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Story -->
+  <section class="py-16 px-6 max-w-6xl mx-auto">
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <h2 class="text-3xl font-bold text-[#DA251D] mb-4">Our Story</h2>
+        <p class="text-gray-700 leading-relaxed text-sm">
+          RedFork was born from a simple idea: dining should be easy, delightful, and personal. We blend curated
+          cuisine,
+          smart technology, and thoughtful design to create a restaurant experience you’ll remember — whether it's a
+          solo
+          lunch or a group celebration.
+        </p>
+      </div>
+      <img src="https://images.pexels.com/photos/1510692/pexels-photo-1510692.jpeg"
+        onerror="this.src='https://via.placeholder.com/600x400?text=Our+Story'" alt="Our Story"
+        class="rounded-lg shadow-lg w-full">
+    </div>
+  </section>
+
+  <!-- Mission & Vision -->
+  <section class="bg-gray-100 py-16 px-6">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+      <img src="https://images.pexels.com/photos/27774181/pexels-photo-27774181.jpeg"
+        onerror="this.src='https://via.placeholder.com/600x400?text=Our+Vision'" alt="Our Vision"
+        class="rounded-lg shadow-lg w-full">
+      <div>
+        <h2 class="text-3xl font-bold text-[#DA251D] mb-4">Our Mission & Vision</h2>
+        <p class="text-gray-700 text-sm leading-relaxed mb-4">
+          We believe technology can elevate dining without removing its soul. Our platform connects people to food
+          experiences with real-time reservations, custom preferences, and loyalty rewards — all crafted to fit your
+          lifestyle.
+        </p>
+        <p class="text-gray-700 text-sm leading-relaxed">
+          Our mission is to revolutionize the dining experience through innovation, connection, and personalized
+          hospitality.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Values -->
+  <section class="py-16 px-6 max-w-6xl mx-auto text-center">
+    <h2 class="text-3xl font-bold text-gray-800 mb-10">Our Core Values</h2>
+    <div class="grid md:grid-cols-3 gap-8">
+      <div>
+        <div class="text-4xl mb-2">🤝</div>
+        <h3 class="font-semibold text-[#DA251D]">Hospitality First</h3>
+        <p class="text-sm text-gray-600 mt-2">We treat every guest like family — always warm, respectful and welcoming.
+        </p>
+      </div>
+      <div>
+        <div class="text-4xl mb-2">🌱</div>
+        <h3 class="font-semibold text-[#DA251D]">Sustainability</h3>
+        <p class="text-sm text-gray-600 mt-2">We are committed to eco-friendly practices from kitchen to table.</p>
+      </div>
+      <div>
+        <div class="text-4xl mb-2">💡</div>
+        <h3 class="font-semibold text-[#DA251D]">Innovation</h3>
+        <p class="text-sm text-gray-600 mt-2">We use tech to simplify dining while keeping the magic of real connection.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+<section id="ctaSection" class="cta-section bg-[#DA251D] text-white py-16 px-6 text-center">
+  <h2 class="text-3xl font-bold mb-4">Ready to experience RedFork?</h2>
+  <p class="text-sm mb-6">Sign up now and explore a new way to dine, exclusive menus and more.</p>
+  <a href="/signup" class="bg-white text-[#DA251D] px-6 py-2 rounded font-semibold hover:bg-gray-100 transition">Join Now</a>
+</section>
+
+    {% include 'partials/footer.html' %}
+
+    <!-- Scripts -->
+    <script type="module" src="/static/js/controllers/about.js"></script>
+
+    <script type="module" src="/static/js/controllers/navbar.js"></script>
+
+</body>
+
+</html>

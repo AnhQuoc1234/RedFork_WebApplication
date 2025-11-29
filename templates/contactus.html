@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | RedFork</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+  <style>
+    .logo-font {
+      font-family: 'Dancing Script', cursive;
+    }
+  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+</head>
+
+<body class="bg-gray-50">
+
+  {% include 'partials/navbar.html' %}
+
+
+  <!-- Hero -->
+  <section class="text-center py-10 px-4">
+    <h1 class="text-4xl font-bold text-primary mb-2">Contact Us</h1>
+    <p class="text-gray-600">We’d love to hear from you! For reservations, questions, or feedback, drop us a message.
+    </p>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="max-w-6xl mx-auto grid md:grid-cols-2 gap-8 px-4 py-10">
+
+    <!-- Contact Info -->
+    <div class="space-y-4">
+      <h2 class="text-2xl font-bold text-primary">Get in Touch</h2>
+      <p><strong>Phone:</strong> +84 (555) 123-4567</p>
+      <p><strong>Email:</strong> anhquoc020104@gmail.com</p>
+      <p><strong>Address:</strong><br>20 Cong Hoa, Tan Binh Ward, HCM City</p>
+      <div>
+        <h3 class="font-semibold mt-4 mb-1">Business Hours</h3>
+        <p class="text-sm text-gray-600 leading-relaxed">
+          Mon–Fri: 10:00 AM – 9:00 PM<br>
+          Sun: 11:30 AM – 9:30 PM
+        </p>
+      </div>
+    </div>
+
+    <!-- Contact Form -->
+    <div class="bg-gray-50 p-6 rounded shadow">
+      <h2 class="text-xl font-bold text-primary mb-5">Send a Message</h2>
+      <form id="ContactForm" class="space-y-4">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <input type="text" placeholder="Your name" class="border rounded p-2 w-full">
+          <input type="email" placeholder="Your email" class="border rounded p-2 w-full">
+        </div>
+        <input type="text" placeholder="Phone number" class="border rounded p-2 w-full">
+        <select class="border rounded p-2 w-full">
+          <option value="">Select a topic</option>
+          <option>Reservation</option>
+          <option>Partnership</option>
+          <option>Feedback</option>
+          <option>Others</option>
+        </select>
+        <textarea rows="4" placeholder="Your message" class="border rounded p-2 w-full"></textarea>
+        <label class="inline-flex items-center text-sm">
+          <input type="checkbox" class="form-checkbox text-primary">
+          <span class="ml-2">I agree to the privacy policy</span>
+        </label>
+        <button type="submit" class="bg-red-600 hover:bg-red-700 text-white px-6 py-2 rounded ml-20">Send
+          Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Map -->
+<section class="max-w-6xl mx-auto px-4 py-8">
+  <h2 class="text-2xl font-bold text-center mb-4">Find Us</h2>
+  <div class="w-full h-96 rounded overflow-hidden shadow">
+    <iframe class="w-full h-full"
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.177558486184!2d106.65843211462208!3d10.797377261794062!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x317529362946f71f%3A0x1b78f4c7742fef95!2s20%20C%E1%BB%99ng%20H%C3%B2a%2C%20Ph%C6%B0%E1%BB%9Dng%204%2C%20T%C3%A2n%20B%C3%ACnh%2C%20Th%C3%A0nh%20ph%E1%BB%91%20H%E1%BB%93%20Ch%C3%AD%20Minh!5e0!3m2!1sen!2s!4v1752097545354!5m2!1sen!2s"
+      allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+  <p class="text-center text-sm text-gray-600 mt-2">20 Cộng Hòa, Tân Bình, TP. Hồ Chí Minh</p>
+</section>
+
+  {% include 'partials/footer.html' %}
+
+  <!-- Scripts -->
+  <script type="module" src="/static/js/controllers/contact.js"></script>
+
+
+  <script type="module" src="/static/js/controllers/navbar.js"></script>
+
+
+</body>
+
+</html>

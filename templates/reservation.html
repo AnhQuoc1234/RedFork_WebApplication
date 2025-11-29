@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+</head>
+<style>
+    .logo-font {
+        font-family: 'Dancing Script', cursive;
+    }
+</style>
+
+<body class="bg-gray-50 text-gray-800">
+    {% include 'partials/navbar.html' %}
+    <title>Reservation Policy | RedFork</title>
+
+    <section class="max-w-3xl mx-auto py-12 px-4">
+        <h1 class="text-3xl font-bold text-center text-[#DA251D] mb-6">Reservation Policy</h1>
+
+        <div class="space-y-6 text-base leading-relaxed">
+            <p>At <strong>RedFork</strong>, we strive to provide an exceptional dining experience. To help us serve all
+                guests efficiently, please review our reservation policies below.</p>
+
+            <h2 class="text-xl font-semibold text-[#DA251D]">1. Reservation Confirmation</h2>
+            <p>All reservations must be confirmed via email or phone. Unconfirmed reservations may be subject to
+                cancellation after 15 minutes of the booked time.</p>
+
+            <h2 class="text-xl font-semibold text-[#DA251D]">2. Late Arrivals</h2>
+            <p>If you're running late, please notify us. We will hold your table for a grace period of 15 minutes. After
+                that, it may be released to walk-in guests.</p>
+
+            <h2 class="text-xl font-semibold text-[#DA251D]">3. Group Reservations</h2>
+            <p>Parties of 8 or more must reserve at least 24 hours in advance. A deposit may be required for larger
+                groups during peak hours or weekends.</p>
+
+            <h2 class="text-xl font-semibold text-[#DA251D]">4. Cancellation Policy</h2>
+            <p>We kindly ask that you cancel your reservation at least 2 hours in advance to allow us to accommodate
+                other guests.</p>
+
+            <h2 class="text-xl font-semibold text-[#DA251D]">5. Special Requests</h2>
+            <p>Let us know in advance if you have seating preferences, accessibility needs, or are celebrating a special
+                occasion. We’ll do our best to accommodate.</p>
+
+            <h2 class="text-xl font-semibold text-[#DA251D]">6. No-Show Policy</h2>
+            <p>Guests who fail to arrive for their reservation without notice may be restricted from future bookings
+                during busy periods.</p>
+
+            <p>We appreciate your understanding and cooperation. If you have any questions, feel free to <a
+                    href="/contactus" class="text-[#DA251D] underline">contact us</a>.</p>
+        </div>
+    </section>
+
+    {% include 'partials/footer.html' %}
+
+    <!-- Scripts -->
+    <script type="module" src="/static/js/auth_check.js"></script>
+
+    <script type="module" src="/static/js/navbar.js"></script>
+
+</body>
+
+</html>
